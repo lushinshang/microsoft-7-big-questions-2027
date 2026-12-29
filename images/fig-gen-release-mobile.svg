@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" role="img" aria-labelledby="t-msft-am d-msft-am">
+  <title id="t-msft-am">生成量大增，發版儲存庫僅小增</title>
+  <desc id="d-msft-am">以採用 AI 寫程式工具前為 100 的換算指數比較：軟體生成量由 100 增至約 340（增幅約 240%），當週有發版儲存庫由 100 增至約 130（增幅約 30%）。兩者為各自增幅，不是上線通過率。</desc>
+  <style>
+    text { font-family: "PingFang TC","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif; }
+    .bg { fill: #ffffff; }
+    .frame { fill: none; stroke: #cfd3d8; stroke-width: 2; }
+    .title { fill: #1f2328; font-size: 32px; font-weight: 800; }
+    .sub { fill: #565d66; font-size: 22px; }
+    .label { fill: #1f2328; font-size: 26px; font-weight: 700; }
+    .tick { fill: #565d66; font-size: 22px; }
+    .badge-a { fill: #1f4e8c; font-size: 24px; font-weight: 800; }
+    .badge-b { fill: #7a4b00; font-size: 24px; font-weight: 800; }
+    .grid { stroke: #e4e6e9; stroke-width: 1.5; stroke-dasharray: 5 5; }
+    .axis { stroke: #565d66; stroke-width: 2; }
+    .bar-base { fill: #b9c0c8; animation: fadeIn 0.4s ease both; }
+    .bar-gen { fill: #1f4e8c; transform-box: fill-box; transform-origin: left center; animation: growBar 0.9s 0.25s cubic-bezier(.2,.7,.2,1) both; }
+    .bar-rel { fill: #b37412; transform-box: fill-box; transform-origin: left center; animation: growBar 0.9s 0.4s cubic-bezier(.2,.7,.2,1) both; }
+    .lbl-anim { animation: fadeIn 0.45s 1.15s ease both; }
+    .note { fill: #565d66; font-size: 21px; }
+    @keyframes fadeIn { from { opacity: 0.35; } to { opacity: 1; } }
+    @keyframes growBar { from { transform: scaleX(0.32); opacity: 0.4; } to { transform: scaleX(1); opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .bar-base, .bar-gen, .bar-rel, .lbl-anim { animation: none !important; opacity: 1 !important; transform: none !important; }
+    }
+  </style>
+  <rect class="bg" width="600" height="760" rx="8"/>
+  <rect class="frame" x="1" y="1" width="598" height="758" rx="8"/>
+  <text class="title" x="32" y="60">生成量大增，</text>
+  <text class="title" x="32" y="100">發版儲存庫僅小增</text>
+  <text class="sub" x="32" y="140">以採用前為 100 的換算指數</text>
+
+  <!-- Scale: x=36 to x=556 (520px => 0 to 400, 1.3px per unit) -->
+  <line class="grid" x1="166" y1="185" x2="166" y2="565"/>
+  <line class="grid" x1="296" y1="185" x2="296" y2="565"/>
+  <line class="grid" x1="426" y1="185" x2="426" y2="565"/>
+  <line class="grid" x1="556" y1="185" x2="556" y2="565"/>
+  <line class="axis" x1="36" y1="185" x2="36" y2="565"/>
+
+  <!-- Group 1 -->
+  <text class="label" x="36" y="218">軟體生成量（commits 累計）</text>
+  <rect class="bar-base" x="36" y="238" width="130" height="44" rx="4"/>
+  <text class="tick lbl-anim" x="180" y="268">採用前 100</text>
+  <rect class="bar-gen" x="36" y="294" width="442" height="50" rx="4"/>
+  <text class="badge-a lbl-anim" x="36" y="378">約 340（+240%）</text>
+
+  <!-- Group 2 -->
+  <text class="label" x="36" y="428">當週有發版儲存庫（不同指標非轉換率）</text>
+  <rect class="bar-base" x="36" y="448" width="130" height="44" rx="4"/>
+  <text class="tick lbl-anim" x="180" y="478">採用前 100</text>
+  <rect class="bar-rel" x="36" y="504" width="169" height="50" rx="4"/>
+  <text class="badge-b lbl-anim" x="218" y="538">約 130（+30%）</text>
+
+  <text class="tick" x="36" y="596" text-anchor="middle">0</text>
+  <text class="tick" x="166" y="596" text-anchor="middle">100</text>
+  <text class="tick" x="296" y="596" text-anchor="middle">200</text>
+  <text class="tick" x="426" y="596" text-anchor="middle">300</text>
+  <text class="tick" x="556" y="596" text-anchor="middle">400</text>
+
+  <line x1="32" y1="622" x2="568" y2="622" stroke="#e4e6e9" stroke-width="1.5"/>
+  <text class="note" x="32" y="656">註：240% 與 30% 是各自增幅，</text>
+  <text class="note" x="32" y="686">並非「只有 30% 通過上線」。</text>
+  <text class="note" x="32" y="722">資料：微軟引述 GitHub 研究；本文換算。</text>
+</svg>

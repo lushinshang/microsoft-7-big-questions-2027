@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 980" role="img" aria-labelledby="t-msft-bm d-msft-bm">
+  <title id="t-msft-bm">設定沒變，風險卻變了</title>
+  <desc id="d-msft-bm">報帳代理人讀取含惡意指示的外部文件後提出異常動作，模型外的政策檢查依風險分流四種處置：保留安全讀取、阻斷寫入、重大動作人工核准、高風險時隔離。</desc>
+  <style>
+    text { font-family: "PingFang TC","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif; }
+    .bg { fill: #ffffff; }
+    .frame { fill: none; stroke: #cfd3d8; stroke-width: 2; }
+    .title { fill: #1f2328; font-size: 32px; font-weight: 800; }
+    .sub { fill: #565d66; font-size: 22px; }
+    .zone-lbl { fill: #4a5568; font-size: 21px; font-weight: 700; }
+    .zone-lbl-b { fill: #1f4e8c; font-size: 21px; font-weight: 700; }
+    .node { fill: #ffffff; stroke: #565d66; stroke-width: 2; }
+    .node-risk { fill: #fff4f2; stroke: #a63a2b; stroke-width: 2.5; }
+    .node-gate { fill: #1f4e8c; stroke: #1f4e8c; stroke-width: 2; }
+    .node-ok { fill: #f1f8f4; stroke: #1e6b45; stroke-width: 2; }
+    .node-warn { fill: #fff8eb; stroke: #7a4b00; stroke-width: 2; }
+    .txt { fill: #1f2328; font-size: 24px; font-weight: 700; }
+    .txt-risk { fill: #a63a2b; font-size: 24px; font-weight: 800; }
+    .txt-white { fill: #ffffff; font-size: 24px; font-weight: 800; }
+    .txt-ok { fill: #1e6b45; font-size: 24px; font-weight: 700; }
+    .txt-warn { fill: #7a4b00; font-size: 24px; font-weight: 700; }
+    .arrow { stroke: #565d66; stroke-width: 2.5; fill: none; }
+    .arrow-risk { stroke: #a63a2b; stroke-width: 2.5; fill: none; }
+    .arrow-blue { stroke: #1f4e8c; stroke-width: 2.5; fill: none; }
+    .s1 { animation: stepFade 0.35s 0s ease both; }
+    .s2 { animation: stepFade 0.35s 0.4s ease both; }
+    .s3 { animation: stepFade 0.35s 0.8s ease both; }
+    .s4 { animation: stepFade 0.4s 1.2s ease both; }
+    .note { fill: #565d66; font-size: 21px; }
+    @keyframes stepFade { from { opacity: 0.35; } to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .s1, .s2, .s3, .s4 { animation: none !important; opacity: 1 !important; }
+    }
+  </style>
+  <defs>
+    <marker id="am-g" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#565d66"/></marker>
+    <marker id="am-r" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#a63a2b"/></marker>
+    <marker id="am-b" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f4e8c"/></marker>
+  </defs>
+  <rect class="bg" width="600" height="980" rx="8"/>
+  <rect class="frame" x="1" y="1" width="598" height="978" rx="8"/>
+  <text class="title" x="32" y="56">設定沒變，風險卻變了</text>
+  <text class="sub" x="32" y="92">外部確定性控制如何包圍 AI 代理人</text>
+
+  <text class="zone-lbl" x="32" y="138">模型範圍：可能判斷錯誤</text>
+  <g class="s1">
+    <rect class="node" x="48" y="156" width="504" height="62" rx="6"/>
+    <text class="txt" x="300" y="196" text-anchor="middle">已核准報帳任務（起始權限正確）</text>
+    <line class="arrow" x1="300" y1="218" x2="300" y2="248" marker-end="url(#am-g)"/>
+    <rect class="node" x="48" y="252" width="504" height="62" rx="6"/>
+    <text class="txt" x="300" y="292" text-anchor="middle">讀取外部文件（發票／附件）</text>
+  </g>
+  <g class="s2">
+    <line class="arrow-risk" x1="300" y1="314" x2="300" y2="344" marker-end="url(#am-r)"/>
+    <rect class="node-risk" x="48" y="348" width="504" height="62" rx="6"/>
+    <text class="txt-risk" x="300" y="388" text-anchor="middle">夾帶惡意指示（提示詞注入）</text>
+    <line class="arrow-risk" x1="300" y1="410" x2="300" y2="440" marker-end="url(#am-r)"/>
+    <rect class="node-risk" x="48" y="444" width="504" height="62" rx="6"/>
+    <text class="txt-risk" x="300" y="484" text-anchor="middle">提出異常動作（風險改變）</text>
+  </g>
+
+  <text class="zone-lbl-b" x="32" y="544">外部控制：依政策決定（模型外）</text>
+  <g class="s3">
+    <line class="arrow-blue" x1="300" y1="506" x2="300" y2="556" marker-end="url(#am-b)"/>
+    <rect class="node-gate" x="48" y="560" width="504" height="64" rx="8"/>
+    <text class="txt-white" x="300" y="601" text-anchor="middle">政策檢查閘門（核對身分與任務）</text>
+  </g>
+  <g class="s4">
+    <line class="arrow-blue" x1="300" y1="624" x2="300" y2="652" marker-end="url(#am-b)"/>
+    <rect class="node-ok" x="48" y="656" width="242" height="66" rx="6"/>
+    <text class="txt-ok" x="169" y="698" text-anchor="middle">保留安全讀取</text>
+    <rect class="node-warn" x="310" y="656" width="242" height="66" rx="6"/>
+    <text class="txt-warn" x="431" y="698" text-anchor="middle">阻斷寫入動作</text>
+    <rect class="node-warn" x="48" y="738" width="242" height="66" rx="6"/>
+    <text class="txt-warn" x="169" y="780" text-anchor="middle">人工核准</text>
+    <rect class="node-risk" x="310" y="738" width="242" height="66" rx="6"/>
+    <text class="txt-risk" x="431" y="780" text-anchor="middle">高風險時隔離</text>
+  </g>
+
+  <line x1="32" y1="840" x2="568" y2="840" stroke="#e4e6e9" stroke-width="1.5"/>
+  <text class="note" x="32" y="878">依微軟原文報帳案例整理。四種處置</text>
+  <text class="note" x="32" y="908">依風險選用，非固定順序；讀取仍需</text>
+  <text class="note" x="32" y="938">留意敏感資料外洩風險。</text>
+</svg>

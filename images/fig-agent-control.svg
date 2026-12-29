@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" role="img" aria-labelledby="t-msft-b d-msft-b">
+  <title id="t-msft-b">設定沒變，風險卻變了</title>
+  <desc id="d-msft-b">報帳代理人讀取含惡意指示的外部文件後提出異常動作，模型外的政策檢查依風險分流四種處置：保留安全讀取、阻斷寫入、重大動作人工核准、高風險時隔離。</desc>
+  <style>
+    text { font-family: "PingFang TC","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif; }
+    .bg { fill: #ffffff; }
+    .frame { fill: none; stroke: #cfd3d8; stroke-width: 1.5; }
+    .title { fill: #1f2328; font-size: 26px; font-weight: 800; }
+    .sub { fill: #565d66; font-size: 16px; }
+    .zone-a { fill: #f7f6f3; stroke: #cfd3d8; stroke-width: 1.5; stroke-dasharray: 6 4; }
+    .zone-b { fill: #eef3fa; stroke: #1f4e8c; stroke-width: 1.5; stroke-dasharray: 6 4; }
+    .zone-lbl { fill: #4a5568; font-size: 15px; font-weight: 700; }
+    .zone-lbl-b { fill: #1f4e8c; font-size: 15px; font-weight: 700; }
+    .node { fill: #ffffff; stroke: #565d66; stroke-width: 1.8; }
+    .node-risk { fill: #fff4f2; stroke: #a63a2b; stroke-width: 2.2; }
+    .node-gate { fill: #1f4e8c; stroke: #1f4e8c; stroke-width: 2; }
+    .node-ok { fill: #f1f8f4; stroke: #1e6b45; stroke-width: 1.8; }
+    .node-warn { fill: #fff8eb; stroke: #7a4b00; stroke-width: 1.8; }
+    .txt { fill: #1f2328; font-size: 17px; font-weight: 700; }
+    .txt-sub { fill: #565d66; font-size: 15px; }
+    .txt-risk { fill: #a63a2b; font-size: 17px; font-weight: 800; }
+    .txt-white { fill: #ffffff; font-size: 17px; font-weight: 800; }
+    .txt-ok { fill: #1e6b45; font-size: 17px; font-weight: 700; }
+    .txt-warn { fill: #7a4b00; font-size: 17px; font-weight: 700; }
+    .arrow { stroke: #565d66; stroke-width: 2; fill: none; }
+    .arrow-risk { stroke: #a63a2b; stroke-width: 2.2; fill: none; }
+    .arrow-blue { stroke: #1f4e8c; stroke-width: 2; fill: none; }
+    .s1 { animation: stepFade 0.35s 0s ease both; }
+    .s2 { animation: stepFade 0.35s 0.4s ease both; }
+    .s3 { animation: stepFade 0.35s 0.8s ease both; }
+    .s4 { animation: stepFade 0.4s 1.2s ease both; }
+    .note { fill: #565d66; font-size: 15px; }
+    @keyframes stepFade { from { opacity: 0.35; } to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .s1, .s2, .s3, .s4 { animation: none !important; opacity: 1 !important; }
+    }
+  </style>
+  <defs>
+    <marker id="arr-g" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#565d66"/></marker>
+    <marker id="arr-r" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#a63a2b"/></marker>
+    <marker id="arr-b" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#1f4e8c"/></marker>
+  </defs>
+  <rect class="bg" width="1000" height="500" rx="6"/>
+  <rect class="frame" x="1" y="1" width="998" height="498" rx="6"/>
+  <text class="title" x="36" y="48">設定沒變，風險卻變了</text>
+  <text class="sub" x="36" y="76">確定性外部控制如何包圍非確定性 AI 代理人</text>
+
+  <!-- Left zone: Model -->
+  <rect class="zone-a" x="28" y="98" width="462" height="328" rx="8"/>
+  <text class="zone-lbl" x="46" y="124">模型範圍：可能判斷錯誤</text>
+
+  <!-- Right zone: External Control -->
+  <rect class="zone-b" x="514" y="98" width="458" height="328" rx="8"/>
+  <text class="zone-lbl-b" x="532" y="124">外部控制：依政策決定（位於模型外）</text>
+
+  <!-- Step 1 -->
+  <g class="s1">
+    <rect class="node" x="52" y="152" width="184" height="72" rx="6"/>
+    <text class="txt" x="144" y="182" text-anchor="middle">已核准報帳任務</text>
+    <text class="txt-sub" x="144" y="206" text-anchor="middle">起始權限正確</text>
+    <line class="arrow" x1="236" y1="188" x2="274" y2="188" marker-end="url(#arr-g)"/>
+    <rect class="node" x="278" y="152" width="186" height="72" rx="6"/>
+    <text class="txt" x="371" y="182" text-anchor="middle">讀取外部文件</text>
+    <text class="txt-sub" x="371" y="206" text-anchor="middle">發票／附件輸入</text>
+  </g>
+
+  <!-- Step 2 -->
+  <g class="s2">
+    <line class="arrow-risk" x1="371" y1="224" x2="371" y2="262" marker-end="url(#arr-r)"/>
+    <rect class="node-risk" x="278" y="266" width="186" height="76" rx="6"/>
+    <text class="txt-risk" x="371" y="298" text-anchor="middle">夾帶惡意指示</text>
+    <text class="txt-sub" x="371" y="324" text-anchor="middle">提示詞注入</text>
+    <line class="arrow-risk" x1="278" y1="304" x2="240" y2="304" marker-end="url(#arr-r)"/>
+    <rect class="node-risk" x="52" y="266" width="184" height="76" rx="6"/>
+    <text class="txt-risk" x="144" y="298" text-anchor="middle">提出異常動作</text>
+    <text class="txt-sub" x="144" y="324" text-anchor="middle">行為與風險改變</text>
+  </g>
+
+  <!-- Step 3 -->
+  <g class="s3">
+    <path class="arrow-blue" d="M 144 342 L 144 388 L 622 388 L 622 346" marker-end="url(#arr-b)"/>
+    <rect class="node-gate" x="536" y="256" width="174" height="86" rx="8"/>
+    <text class="txt-white" x="623" y="292" text-anchor="middle">政策檢查閘門</text>
+    <text class="txt-white" x="623" y="318" text-anchor="middle" style="font-size:15px;font-weight:400;">核對身分與任務</text>
+  </g>
+
+  <!-- Step 4: 4 proportional responses -->
+  <g class="s4">
+    <path class="arrow-blue" d="M 710 278 L 748 182" marker-end="url(#arr-b)"/>
+    <path class="arrow-blue" d="M 710 292 L 748 256" marker-end="url(#arr-b)"/>
+    <path class="arrow-blue" d="M 710 308 L 748 328" marker-end="url(#arr-b)"/>
+    <path class="arrow-blue" d="M 710 324 L 748 394" marker-end="url(#arr-b)"/>
+
+    <rect class="node-ok" x="752" y="148" width="200" height="58" rx="6"/>
+    <text class="txt-ok" x="852" y="184" text-anchor="middle">保留安全讀取</text>
+
+    <rect class="node-warn" x="752" y="220" width="200" height="58" rx="6"/>
+    <text class="txt-warn" x="852" y="256" text-anchor="middle">阻斷寫入動作</text>
+
+    <rect class="node-warn" x="752" y="292" width="200" height="58" rx="6"/>
+    <text class="txt-warn" x="852" y="328" text-anchor="middle">重大動作人工核准</text>
+
+    <rect class="node-risk" x="752" y="362" width="200" height="54" rx="6"/>
+    <text class="txt-risk" x="852" y="396" text-anchor="middle">高風險時隔離</text>
+  </g>
+
+  <text class="note" x="36" y="458">圖說：依微軟原文報帳代理人案例整理。四種處置依風險程度選用，並非固定依序執行。</text>
+  <text class="note" x="36" y="482">補充提醒：「保留讀取」仍需留意敏感資料經輸出或外連外洩的風險。</text>
+</svg>
