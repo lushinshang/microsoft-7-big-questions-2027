@@ -257,7 +257,7 @@ code{border-radius:var(--th-radius-code)}
 <p>假設一支軟體團隊引進 AI 工具，工程師提交程式碼的次數增加了 240%，你會期待他們多交付多少軟體？</p>
 <p>一篇尚未經期刊同儕審查的工作論文，分析了逾 50 萬名 GitHub 開發者。研究估計，從自動完成到自主代理人，各代 AI 工具讓程式碼提交次數累計增加約 <strong>240%</strong>，版本發布相關指標只增加約 <strong>30%</strong>。後者沒有單獨估計自主代理人的影響，兩個數字不能直接相除。</p>
 <p>這兩個百分比各自與採用工具前的水準相比。研究沒有追蹤一批 AI 寫出的程式碼，看看其中多少通過審查。光憑這兩個數字，算不出上線通過率。</p>
-<p>值得追問的是另一件事。當寫程式變得這麼快，剩下的時間花到哪裡去了？</p>
+<p>寫程式變快了，省下的時間花到哪裡去了？</p>
 <figure><img src="images/official-00-7qs.jpg" width="1200" height="672" loading="lazy" alt="藍色背景前，珊瑚色數字 7 立在幾何方塊上。"><figcaption>圖片來源：Microsoft Source；原文註明為 AI 生成插圖。</figcaption></figure>
 <p>微軟在 2026 年 12 月 11 日發布的 <a href="https://news.microsoft.com/source/features/innovation/7-big-questions-for-2027/" target="_blank" rel="noopener noreferrer">《7 Big Questions for 2027》</a>，請七位主管談談即將到來的一年。負責工作研究的科學家、GitHub 營運長、醫療 AI 團隊主管、數位犯罪防治團隊負責人，各自談了手上的問題。</p>
 <p>七個人談的領域相距甚遠。有人在意上班族睡著以後，AI 還能繼續做多少事。有人擔心研究進展太快，人類逐漸看不懂自己找到的解法。還有人正在追查一種按月收費、能分析遭入侵信箱的犯罪服務。</p>
@@ -271,13 +271,13 @@ code{border-radius:var(--th-radius-code)}
 <h2>先看總覽｜微軟 2027 年的 7 個問題（Q1–Q7）</h2>
 <p>下面先按微軟原文順序把 7 個問題、受訪主管與一句話答案攤開，後面五章再依張力脈絡拆開深讀。</p>
 <div class="dg-ov-grid">
-  <div class="dg-ov-card"><div class="dg-ov-head"><span class="dg-ov-num">Q1</span><strong>如何確保 AI 代理人安全並建立信任？</strong></div><div class="dg-ov-en">What does it take to secure and trust agents? · Nadim Abdo</div><p>別問代理人值不值得信任，要用「模型外」的確定性控制（身分盤點、零常駐權限、資料保護、動態降級）包圍非確定性智慧。</p></div>
-  <div class="dg-ov-card"><div class="dg-ov-head"><span class="dg-ov-num">Q2</span><strong>AI 會怎麼改變工作日的形狀？</strong></div><div class="dg-ov-en">How will AI change the shape of the workday? · Jaime Teevan</div><p>生成內容變便宜後，瓶頸變成人的注意力：最忙碌前 10% 使用者每 102 秒收到一次通知，已排程 Cowork 任務近半在工時外。</p></div>
-  <div class="dg-ov-card"><div class="dg-ov-head"><span class="dg-ov-num">Q3</span><strong>AI 與量子運算會如何重塑科學發現？</strong></div><div class="dg-ov-en">How will AI and quantum computing reshape scientific discovery? · Aseem Datar</div><p>結合代理人式探索、可擴展量子模擬與自動化實驗改寫科學方法；原文屬願景論述，未附量化實績。</p></div>
-  <div class="dg-ov-card"><div class="dg-ov-head"><span class="dg-ov-num">Q4</span><strong>AI 會如何持續重塑軟體開發？</strong></div><div class="dg-ov-en">How will AI continue to reshape software development? · Kyle Daigle</div><p>勝負轉向驗證與判斷力；GitHub 一年推送 179 億次，MDASH 試辦收斂出 99 份報告（55 件修復、14 件發布）。</p></div>
-  <div class="dg-ov-card"><div class="dg-ov-head"><span class="dg-ov-num">Q5</span><strong>什麼是「醫療超級智慧」，它將如何改變醫療照護？</strong></div><div class="dg-ov-en">What is medical superintelligence and how will it transform your healthcare? · Dominic King</div><p>MAI-DxO 基準高於醫師對照組，但「基準分數不等於病患結果」，醫療超級智慧目前仍是願景。</p></div>
-  <div class="dg-ov-card"><div class="dg-ov-head"><span class="dg-ov-num">Q6</span><strong>當研究速度超過人類理解，會發生什麼事？</strong></div><div class="dg-ov-en">What happens when research moves faster than human understanding? · Doug Burger</div><p>限制正從「解題速度」轉移到「人類能多快理解、索引並驗證這些解法是否安全」。</p></div>
-  <div class="dg-ov-card"><div class="dg-ov-head"><span class="dg-ov-num">Q7</span><strong>AI 如何改變對抗網路犯罪、詐欺與詐騙的戰局？</strong></div><div class="dg-ov-en">How is AI changing the fight against cybercrime, fraud and scams? · Steven Masada</div><p>罪犯把精密釣魚與詐欺包成付費服務（EvilTokens 關聯逾萬組織、逾 1.2 萬信箱）；必須強化付款查證並以 AI 聯防。</p></div>
+  <div class="dg-ov-card"><div class="dg-ov-head"><span class="dg-ov-num">Q1</span><strong>如何確保 AI 代理人安全並建立信任？</strong></div><div class="dg-ov-en">What does it take to secure and trust agents? · Nadim Abdo</div><p>先假設它會受騙，再由模型外的系統管住身分、權限、資料和付款等動作。</p></div>
+  <div class="dg-ov-card"><div class="dg-ov-head"><span class="dg-ov-num">Q2</span><strong>AI 會怎麼改變工作日的形狀？</strong></div><div class="dg-ov-en">How will AI change the shape of the workday? · Jaime Teevan</div><p>生成內容變便宜後，瓶頸換成人的注意力：最忙碌的前 10% 使用者，平均每 102 秒收到一次通知；已排程 Cowork 任務的執行紀錄，有 48% 落在平日工作時段外。</p></div>
+  <div class="dg-ov-card"><div class="dg-ov-head"><span class="dg-ov-num">Q3</span><strong>AI 與量子運算會如何重塑科學發現？</strong></div><div class="dg-ov-en">How will AI and quantum computing reshape scientific discovery? · Aseem Datar</div><p>Datar 期待代理人、量子模擬與自動化實驗串成一條研究流程，但原文沒有提出量化成果。</p></div>
+  <div class="dg-ov-card"><div class="dg-ov-head"><span class="dg-ov-num">Q4</span><strong>AI 會如何持續重塑軟體開發？</strong></div><div class="dg-ov-en">How will AI continue to reshape software development? · Kyle Daigle</div><p>程式碼寫得快，還要驗證跟得上。GitHub 在截至 2026 年 9 月的統計年度收到 179 億次推送；MDASH 試辦送出 99 份報告，截至 11 月 15 日修復 55 件，其中 14 件已隨版本發布。</p></div>
+  <div class="dg-ov-card"><div class="dg-ov-head"><span class="dg-ov-num">Q5</span><strong>什麼是「醫療超級智慧」，它將如何改變醫療照護？</strong></div><div class="dg-ov-en">What is medical superintelligence and how will it transform your healthcare? · Dominic King</div><p>在《Science》刊出的研究中，MAI-DxO 的診斷準確率明顯高於一般科醫師對照組，但雙方題目範圍不同。King 也說，基準測試的成績不等於病人的實際結果，醫療超級智慧目前仍是願景。</p></div>
+  <div class="dg-ov-card"><div class="dg-ov-head"><span class="dg-ov-num">Q6</span><strong>當研究速度超過人類理解，會發生什麼事？</strong></div><div class="dg-ov-en">What happens when research moves faster than human understanding? · Doug Burger</div><p>解題愈來愈快，人類能不能看懂、保存並找回這些成果，成了新的瓶頸。</p></div>
+  <div class="dg-ov-card"><div class="dg-ov-head"><span class="dg-ov-num">Q7</span><strong>AI 如何改變對抗網路犯罪、詐欺與詐騙的戰局？</strong></div><div class="dg-ov-en">How is AI changing the fight against cybercrime, fraud and scams? · Steven Masada</div><p>微軟稱 EvilTokens 把精密釣魚與詐欺包成付費服務（關聯逾萬組織、逾 1.2 萬信箱，9 月已遭干擾）；防禦得強化付款查證並以 AI 聯防。</p></div>
 </div>
 </section>
 <h2 id="sec-3">一、工作沒有消失，只是移到了後面（Q2、Q4）</h2>
@@ -314,7 +314,7 @@ code{border-radius:var(--th-radius-code)}
 <p>GitHub 營運長暨微軟開發者行銷長 Kyle Daigle 在第四題，把驗證能力列為軟體交付能否真正加速的關鍵。</p>
 <p>他引用的規模相當驚人。根據 <a href="https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/" target="_blank" rel="noopener noreferrer">GitHub 2026 年 Octoverse 報告</a>，從 <strong>2025 年 10 月 1 日至 2026 年 9 月 30 日</strong>，GitHub 共收到 <strong>179 億次程式碼推送（push）</strong>，超過前兩個統計年度合計的 119 億次。</p>
 <p>一次 push 可以包含多次 commit。GitHub 並未完整拆分這 179 億次推送中，有多少由人手動完成、多少來自自動化工具，也無法把所有新增活動都歸到 AI 頭上。</p>
-<p>更值得看的，是 Daigle 提到的一次資安試辦。</p>
+<p>Daigle 還提到一次資安試辦。</p>
 <p><a href="https://www.microsoft.com/en-us/security/blog/2026/05/12/defense-at-ai-speed-microsofts-new-multi-model-agentic-security-system-tops-leading-industry-benchmark/" target="_blank" rel="noopener noreferrer">Codename MDASH</a> 是 Microsoft Security 開發的多模型代理式資安系統。微軟和 GitHub 合作，邀請六個曾參與 GitHub 開源資助計畫、同意接受檢查的專案試辦，包括 Caddy、Express、ImageMagick 和 Netty 等。</p>
 <p><a href="https://blog.github.com/open-source/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/" target="_blank" rel="noopener noreferrer">GitHub 在 11 月 17 日公布的處理紀錄</a>，讓人難得有機會沿著一項 AI 工作成果，看到它離開模型之後的遭遇。</p>
 <div class="table-scroll" tabindex="0" role="region" aria-label="表格（可左右捲動）"><table><thead><tr><th scope="col">處理階段</th><th scope="col">數量</th><th scope="col">到了這一步，有什麼進展？</th></tr></thead><tbody><tr><td class="k" data-label="處理階段">系統標記潛在問題</td><td data-label="數量">9,791 項</td><td data-label="到了這一步，有什麼進展？">找到值得進一步檢查的疑點</td></tr><tr><td data-label="處理階段">AI 分流、七名 Microsoft FORGE Lab 研究員人工檢查</td><td data-label="數量">99 份</td><td data-label="到了這一步，有什麼進展？">維護者收到附修復建議的私下通報</td></tr><tr><td class="k" data-label="處理階段">維護者完成修復</td><td data-label="數量">55 件</td><td data-label="到了這一步，有什麼進展？">截至 11 月 15 日已處理完成</td></tr><tr><td class="k" data-label="處理階段">修復隨版本發布</td><td data-label="數量">14 件</td><td data-label="到了這一步，有什麼進展？">上述 55 件中，已有版本可供取得</td></tr></tbody></table></div>
@@ -409,7 +409,7 @@ figure.dg-hero img{width:100%!important;height:auto!important;max-height:none!im
 <p>他正在利用先進代理人，探索該如何重新組織軟體，讓系統有機會找到人類既有設計之外的最佳化方法。</p>
 <p>在這項工作中，他愈來愈多時間花在理解代理人究竟做了什麼，還得和代理人一起建立一套自己看得懂的抽象概念。修正 AI 犯下的錯誤，反而只占其中一部分。</p>
 <figure><img src="images/official-06-research.jpg" width="1200" height="1200" loading="lazy" alt="珊瑚色階梯的上半段懸浮在空中，與下方階梯之間留有空隙。"><figcaption>圖片來源：Microsoft Source；原文註明為 AI 生成插圖。</figcaption></figure>
-<p>這段話很值得停下來想。</p>
+<p></p>
 <p>學程式設計時，老師會教人把複雜問題切成模組，讓每個模組有清楚的功能、輸入和輸出。這麼做當然是為了方便電腦執行，但也有一個同樣重要的目的。讓下一位接手的人不必重新理解整套系統。</p>
 <p>假如 AI 找到一個更快的解法，卻打破了原本那些方便人類理解的分層，該怎麼辦？</p>
 <p>你或許可以在測試資料上確認它跑得更快。可是，這個速度優勢依賴哪些條件？資料分布一變，它還有用嗎？機器故障時，哪一部分應該先恢復？原本分開處理的兩個問題，會不會因為新的最佳化方式而產生意料之外的牽連？</p>

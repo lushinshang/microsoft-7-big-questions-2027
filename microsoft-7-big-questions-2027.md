@@ -41,19 +41,19 @@
 下面先按微軟原文順序把 7 個問題、受訪主管與一句話答案攤開，後面五章再依張力脈絡拆開深讀。
 
 - **Q1｜如何確保 AI 代理人安全並建立信任？**（*What does it take to secure and trust agents?*）— Nadim Abdo  
-  **一句話答案**：別問代理人值不值得信任，要用「模型外」的確定性控制（身分盤點、零常駐權限、資料保護、動態降級）包圍非確定性智慧。→ 見第二章
+  **一句話答案**：先假設它會受騙，再由模型外的系統管住身分、權限、資料和付款等動作。→ 見第二章
 - **Q2｜AI 會怎麼改變工作日的形狀？**（*How will AI change the shape of the workday?*）— Jaime Teevan  
-  **一句話答案**：生成內容變便宜後，真正的瓶頸是人類注意力（最忙碌前 10% 使用者每 102 秒收到一次通知；已排程 Cowork 任務近半在工時外）。→ 見第一章
+  **一句話答案**：生成內容變便宜後，瓶頸換成人的注意力：最忙碌的前 10% 使用者，平均每 102 秒收到一次通知；已排程 Cowork 任務的執行紀錄，有 48% 落在平日工作時段外。→ 見第一章
 - **Q3｜AI 與量子運算會如何重塑科學發現？**（*How will AI and quantum computing reshape scientific discovery?*）— Aseem Datar  
-  **一句話答案**：結合「代理人式探索」、可擴展量子模擬與自動化實驗，徹底改寫科學方法；但原文未提供量化實績。→ 見第四章
+  **一句話答案**：Datar 期待代理人、量子模擬與自動化實驗串成一條研究流程，但原文沒有提出量化成果。→ 見第四章
 - **Q4｜AI 會如何持續重塑軟體開發？**（*How will AI continue to reshape software development?*）— Kyle Daigle  
-  **一句話答案**：關鍵從「寫多少程式碼」轉向「端到端驗證與判斷力」；2026 年 GitHub 推送達 179 億次，MDASH 試辦已收斂出 99 份報告（55 件修復、14 件發布）。→ 見第一章
+  **一句話答案**：程式碼寫得快，還要驗證跟得上。GitHub 在截至 2026 年 9 月的統計年度收到 179 億次推送；MDASH 試辦送出 99 份報告，截至 11 月 15 日修復 55 件，其中 14 件已隨版本發布。→ 見第一章
 - **Q5｜什麼是「醫療超級智慧」，它將如何改變醫療照護？**（*What is medical superintelligence and how will it transform your healthcare?*）— Dominic King  
-  **一句話答案**：MAI-DxO 在《Science》基準明顯領先對照組，但「基準分數不等於病患結果」，醫療超級智慧目前仍是願景（aspiration）。→ 見第五章
+  **一句話答案**：在《Science》刊出的研究中，MAI-DxO 的診斷準確率明顯高於一般科醫師對照組，但雙方題目範圍不同。King 也說，基準測試的成績不等於病人的實際結果，醫療超級智慧目前仍是願景。→ 見第五章
 - **Q6｜當研究速度超過人類理解，會發生什麼事？**（*What happens when research moves faster than human understanding?*）— Doug Burger  
-  **一句話答案**：瓶頸正從「解題有多快」移向「人類能多快理解、索引並驗證這些解法是否安全」。→ 見第四章
+  **一句話答案**：解題愈來愈快，人類能不能看懂、保存並找回這些成果，成了新的瓶頸。→ 見第四章
 - **Q7｜AI 如何改變對抗網路犯罪、詐欺與詐騙的戰局？**（*How is AI changing the fight against cybercrime, fraud and scams?*）— Steven Masada  
-  **一句話答案**：罪犯已把精密釣魚與詐欺包成付費服務（如關聯逾 10,000 組織、逾 12,000 信箱的 EvilTokens）；防禦必須強化付款查證並以 AI 聯防。→ 見第三章
+  **一句話答案**：微軟稱 EvilTokens 把精密釣魚與詐欺包成付費服務（關聯逾萬組織、逾 1.2 萬信箱，9 月已遭干擾）；防禦得強化付款查證並以 AI 聯防。→ 見第三章
 
 
 ## 一、工作沒有消失，只是移到了後面（Q2、Q4）
