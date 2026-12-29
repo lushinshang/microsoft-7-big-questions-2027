@@ -241,7 +241,7 @@ code{border-radius:var(--th-radius-code)}
 </head>
 <body>
 <a class="skip" href="#main">跳到正文</a>
-<nav class="toc" aria-label="章節導覽"><ul><li><a href="#sec-1" title="開場｜多寫了很多，為什麼沒有多交付那麼多？">開場｜多寫了很多，為什麼沒有多交付那麼多？</a></li><li><a href="#sec-2" title="核心洞察｜七個答案，反覆碰到同一道關卡">核心洞察｜七個答案，反覆碰到同一道關卡</a></li><li><a href="#sec-3" title="一、工作沒有消失，只是移到了後面（Q2、Q4）">工作與軟體</a></li><li><a href="#sec-4" title="二、別問代理人可不可信，先問它受騙後能做什麼（Q1）">代理人安全</a></li><li><a href="#sec-5" title="三、罪犯也買到了自動化（Q7）">EvilTokens</a></li><li><a href="#sec-6" title="四、答案來得太快，人類還看得懂嗎？（Q6、Q3）">科學與研究</a></li><li><a href="#sec-7" title="五、考得比醫師好，仍不等於病人過得更好（Q5）">醫療智慧</a></li><li><a href="#sec-8" title="六、各媒體、機構與評論">媒體與評論</a></li><li><a href="#sec-9" title="收尾｜2027 年可以帶著走的三個問題">收尾｜2027 年可以帶著走的三個問題</a></li><li><a href="#sec-10" title="製作說明">製作說明</a></li><li><a href="#sec-11" title="來源清單">來源</a></li></ul></nav>
+<nav class="toc" aria-label="章節導覽"><ul><li><a href="#sec-1" title="開場｜多寫了很多，為什麼沒有多交付那麼多？">開場｜多寫了很多，為什麼沒有多交付那麼多？</a></li><li><a href="#sec-2" title="核心洞察｜七個答案，反覆碰到同一道關卡">核心洞察｜七個答案，反覆碰到同一道關卡</a></li><li><a href="#sec-overview" title="先看總覽">先看總覽</a></li><li><a href="#sec-3" title="一、工作沒有消失，只是移到了後面（Q2、Q4）">工作與軟體</a></li><li><a href="#sec-4" title="二、別問代理人可不可信，先問它受騙後能做什麼（Q1）">代理人安全</a></li><li><a href="#sec-5" title="三、罪犯也買到了自動化（Q7）">EvilTokens</a></li><li><a href="#sec-6" title="四、答案來得太快，人類還看得懂嗎？（Q6、Q3）">科學與研究</a></li><li><a href="#sec-7" title="五、考得比醫師好，仍不等於病人過得更好（Q5）">醫療智慧</a></li><li><a href="#sec-8" title="六、各媒體、機構與評論">媒體與評論</a></li><li><a href="#sec-9" title="收尾｜2027 年可以帶著走的三個問題">收尾｜2027 年可以帶著走的三個問題</a></li><li><a href="#sec-10" title="製作說明">製作說明</a></li><li><a href="#sec-11" title="來源清單">來源</a></li></ul></nav>
 <div class="page">
 <header class="hero">
 <p class="eyebrow">深度導讀</p>
@@ -267,6 +267,19 @@ code{border-radius:var(--th-radius-code)}
 <p>以前，請同事整理十份方案，光是等待就會讓人重新考慮，究竟需不需要這麼多份。現在，十份方案可以在吃完午餐前送到信箱。逐份讀過、查明依據、找出彼此矛盾的地方，再決定哪一份值得投入預算，仍然得有人花時間。<strong>產出愈便宜，判斷、驗證與建立信任所占的成本就愈顯眼。</strong></p>
 <p>把七個答案放在一起讀，可以看見三種不同的限制。人的注意力有限，無法無止境地接收新成果。企業必須保有系統的控制權，即使代理人誤判，也得有辦法阻止它付款或外傳資料。到了科學與醫療領域，還得取得現實世界的證據，確認一個漂亮的答案真的經得起實驗，或能改善病人的生活。</p>
 <p>這是本篇導讀的歸納。七位主管並未共同提出這套論點，尤其第三題談 AI、量子運算與科學發現，重心仍在拓展人類有能力探索的範圍。也正因為如此，它和第六題放在一起格外有意思。倘若探索能力真能大幅擴張，理解探索結果的能力要怎麼跟上？</p>
+<section id="sec-overview" class="dg-overview" aria-label="微軟 2027 年七大問題總覽">
+<h2>先看總覽｜微軟 2027 年的 7 個問題（Q1–Q7）</h2>
+<p>下面先按微軟原文順序把 7 個問題、受訪主管與一句話答案攤開，後面五章再依張力脈絡拆開深讀。</p>
+<div class="dg-ov-grid">
+  <div class="dg-ov-card"><div class="dg-ov-head"><span class="dg-ov-num">Q1</span><strong>如何確保 AI 代理人安全並建立信任？</strong></div><div class="dg-ov-en">What does it take to secure and trust agents? · Nadim Abdo</div><p>別問代理人值不值得信任，要用「模型外」的確定性控制（身分盤點、零常駐權限、資料保護、動態降級）包圍非確定性智慧。</p></div>
+  <div class="dg-ov-card"><div class="dg-ov-head"><span class="dg-ov-num">Q2</span><strong>AI 會怎麼改變工作日的形狀？</strong></div><div class="dg-ov-en">How will AI change the shape of the workday? · Jaime Teevan</div><p>生成內容變便宜後，瓶頸變成人的注意力：最忙碌前 10% 使用者每 102 秒收到一次通知，已排程 Cowork 任務近半在工時外。</p></div>
+  <div class="dg-ov-card"><div class="dg-ov-head"><span class="dg-ov-num">Q3</span><strong>AI 與量子運算會如何重塑科學發現？</strong></div><div class="dg-ov-en">How will AI and quantum computing reshape scientific discovery? · Aseem Datar</div><p>結合代理人式探索、可擴展量子模擬與自動化實驗改寫科學方法；原文屬願景論述，未附量化實績。</p></div>
+  <div class="dg-ov-card"><div class="dg-ov-head"><span class="dg-ov-num">Q4</span><strong>AI 會如何持續重塑軟體開發？</strong></div><div class="dg-ov-en">How will AI continue to reshape software development? · Kyle Daigle</div><p>勝負轉向驗證與判斷力；GitHub 一年推送 179 億次，MDASH 試辦收斂出 99 份報告（55 件修復、14 件發布）。</p></div>
+  <div class="dg-ov-card"><div class="dg-ov-head"><span class="dg-ov-num">Q5</span><strong>什麼是「醫療超級智慧」，它將如何改變醫療照護？</strong></div><div class="dg-ov-en">What is medical superintelligence and how will it transform your healthcare? · Dominic King</div><p>MAI-DxO 基準高於醫師對照組，但「基準分數不等於病患結果」，醫療超級智慧目前仍是願景。</p></div>
+  <div class="dg-ov-card"><div class="dg-ov-head"><span class="dg-ov-num">Q6</span><strong>當研究速度超過人類理解，會發生什麼事？</strong></div><div class="dg-ov-en">What happens when research moves faster than human understanding? · Doug Burger</div><p>限制正從「解題速度」轉移到「人類能多快理解、索引並驗證這些解法是否安全」。</p></div>
+  <div class="dg-ov-card"><div class="dg-ov-head"><span class="dg-ov-num">Q7</span><strong>AI 如何改變對抗網路犯罪、詐欺與詐騙的戰局？</strong></div><div class="dg-ov-en">How is AI changing the fight against cybercrime, fraud and scams? · Steven Masada</div><p>罪犯把精密釣魚與詐欺包成付費服務（EvilTokens 關聯逾萬組織、逾 1.2 萬信箱）；必須強化付款查證並以 AI 聯防。</p></div>
+</div>
+</section>
 <h2 id="sec-3">一、工作沒有消失，只是移到了後面（Q2、Q4）</h2>
 <h3>AI 可以通宵工作，人得在早上收信</h3>
 <p>想像一下，星期一早上九點，你打開電腦。</p>
@@ -644,18 +657,4 @@ figure.dg-hero img{width:100%!important;height:auto!important;max-height:none!im
 
 </script>
 </body>
-</html><section class="dg-overview" aria-label="微軟 2027 年七大問題總覽">
-<h2>先看總覽｜微軟 2027 年的 7 個問題（Q1–Q7）</h2>
-<p>下面先按微軟原文順序把 7 個問題、受訪主管與一句話答案攤開，後面五章再依張力脈絡拆開深讀。</p>
-<div class="dg-ov-grid">
-  <div class="dg-ov-card"><div class="dg-ov-head"><span class="dg-ov-num">Q1</span><strong>如何確保 AI 代理人安全並建立信任？</strong></div><div class="dg-ov-en">What does it take to secure and trust agents? · Nadim Abdo</div><p>別問代理人值不值得信任，要用「模型外」的確定性控制（身分盤點、零常駐權限、資料保護、動態降級）包圍非確定性智慧。</p></div>
-  <div class="dg-ov-card"><div class="dg-ov-head"><span class="dg-ov-num">Q2</span><strong>AI 會怎麼改變工作日的形狀？</strong></div><div class="dg-ov-en">How will AI change the shape of the workday? · Jaime Teevan</div><p>生成內容變便宜後，瓶頸變成人的注意力：最忙碌前 10% 使用者每 102 秒收到一次通知，已排程 Cowork 任務近半在工時外。</p></div>
-  <div class="dg-ov-card"><div class="dg-ov-head"><span class="dg-ov-num">Q3</span><strong>AI 與量子運算會如何重塑科學發現？</strong></div><div class="dg-ov-en">How will AI and quantum computing reshape scientific discovery? · Aseem Datar</div><p>結合代理人式探索、可擴展量子模擬與自動化實驗改寫科學方法；原文屬願景論述，未附量化實績。</p></div>
-  <div class="dg-ov-card"><div class="dg-ov-head"><span class="dg-ov-num">Q4</span><strong>AI 會如何持續重塑軟體開發？</strong></div><div class="dg-ov-en">How will AI continue to reshape software development? · Kyle Daigle</div><p>勝負轉向驗證與判斷力；GitHub 一年推送 179 億次，MDASH 試辦收斂出 99 份報告（55 件修復、14 件發布）。</p></div>
-  <div class="dg-ov-card"><div class="dg-ov-head"><span class="dg-ov-num">Q5</span><strong>什麼是「醫療超級智慧」，它將如何改變醫療照護？</strong></div><div class="dg-ov-en">What is medical superintelligence and how will it transform your healthcare? · Dominic King</div><p>MAI-DxO 基準高於醫師對照組，但「基準分數不等於病患結果」，醫療超級智慧目前仍是願景。</p></div>
-  <div class="dg-ov-card"><div class="dg-ov-head"><span class="dg-ov-num">Q6</span><strong>當研究速度超過人類理解，會發生什麼事？</strong></div><div class="dg-ov-en">What happens when research moves faster than human understanding? · Doug Burger</div><p>限制正從「解題速度」轉移到「人類能多快理解、索引並驗證這些解法是否安全」。</p></div>
-  <div class="dg-ov-card"><div class="dg-ov-head"><span class="dg-ov-num">Q7</span><strong>AI 如何改變對抗網路犯罪、詐欺與詐騙的戰局？</strong></div><div class="dg-ov-en">How is AI changing the fight against cybercrime, fraud and scams? · Steven Masada</div><p>罪犯把精密釣魚與詐欺包成付費服務（EvilTokens 關聯逾萬組織、逾 1.2 萬信箱）；必須強化付款查證並以 AI 聯防。</p></div>
-</div>
-</section>
-
-
+</html>
